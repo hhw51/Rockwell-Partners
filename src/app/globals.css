@@ -1,29 +1,29 @@
 @import "tailwindcss";
 
 @theme {
-  --color-rockwell-green: #2A3E34;
-  --color-rockwell-green-light: #3A5548;
-  --color-rockwell-green-dark: #1E2E25;
-  --color-rockwell-beige: #D4C3B3;
-  --color-rockwell-beige-light: #ECE5DE;
-  --color-rockwell-beige-dark: #BCA896;
-  --color-rockwell-cream: #FAF9F6;
-  --color-rockwell-cream-dark: #EFECE6;
-  --color-rockwell-charcoal: #181B1A;
-  --color-rockwell-offblack: #121312;
+  --color-rockwell-forest: #2C362B;
+  --color-rockwell-forest-light: #445343;
+  --color-rockwell-forest-dark: #191F18;
+  --color-rockwell-sand: #EAE3D2;
+  --color-rockwell-sand-light: #F4EFE3;
+  --color-rockwell-sand-dark: #C9BFA5;
+  --color-rockwell-alabaster: #F9F8F6;
+  --color-rockwell-alabaster-dark: #EFEFEF;
+  --color-rockwell-slate: #1A1D1A;
+  --color-rockwell-charcoal: #222222;
   
   --font-serif: var(--font-playfair), Georgia, serif;
   --font-sans: var(--font-inter), sans-serif;
 }
 
 :root {
-  --background: #FAF9F6;
-  --foreground: #181B1A;
+  --background: #F9F8F6;
+  --foreground: #222222;
 }
 
 body {
-  background-color: #FAF9F6;
-  color: #181B1A;
+  background-color: #F9F8F6;
+  color: #222222;
   font-family: var(--font-sans);
 }
 
@@ -31,22 +31,30 @@ body {
   font-family: var(--font-serif);
 }
 
-/* Smooth Scrolling */
-html {
-  scroll-behavior: smooth;
-}
-
 /* Custom Scrollbar for Premium Feel */
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #FAF9F6;
+  background: #F9F8F6;
 }
 ::-webkit-scrollbar-thumb {
-  background: #D4C3B3;
-  border-radius: 4px;
+  background: #EAE3D2;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #2A3E34;
+  background: #2C362B;
+}
+
+/* Custom thin line dividers and editorial frames */
+.editorial-border-r {
+  border-right: 1px solid rgba(44, 54, 43, 0.12);
+}
+.editorial-border-b {
+  border-bottom: 1px solid rgba(44, 54, 43, 0.12);
+}
+.editorial-border-l {
+  border-left: 1px solid rgba(44, 54, 43, 0.12);
+}
+.editorial-border-t {
+  border-top: 1px solid rgba(44, 54, 43, 0.12);
 }

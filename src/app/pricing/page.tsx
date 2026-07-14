@@ -22,46 +22,46 @@ export default function Pricing() {
     {
       name: "Starter",
       priceRange: "$499 – $699 / mo",
-      description: "Essential pipeline coverage for solo agents seeking order and consistency.",
+      description: "Pipeline protection for agents seeking routine operational consistency.",
       features: [
         "Lead follow-up within 15 minutes",
         "Initial CRM setup & database cleanup",
-        "Calendar synchronization & management",
-        "Property listing updates & price edits",
-        "Basic client check-in messages",
+        "Calendar synchronization & details log",
+        "Property listing updates & pricing updates",
+        "Basic client check-in message flows",
       ],
       recommended: false,
-      ctaText: "Start with Starter",
+      ctaText: "Start Starter",
     },
     {
       name: "Growth",
       priceRange: "$899 – $1,299 / mo",
-      description: "Active operational support for growing agents and small real estate teams.",
+      description: "Direct active support for growing agents and small sales teams.",
       features: [
-        "Immediate lead response (sub-3 minutes)",
-        "Complete CRM cleanup & pipeline organization",
-        "Appointment setting (listings & showings)",
-        "Database reactivation outreach campaigns",
-        "Transaction support coordination",
-        "Weekly pipeline health reporting",
+        "Lead response under 3 minutes (24/7)",
+        "Complete CRM cleanup & pipeline audits",
+        "Direct appointment setting (listings & showings)",
+        "Database reactivation re-engagement campaigns",
+        "Under-contract coordination support",
+        "Weekly pipeline metric reporting",
       ],
       recommended: true,
-      ctaText: "Choose Growth",
+      ctaText: "Start Growth",
     },
     {
       name: "Premium",
       priceRange: "$1,599 – $2,499 / mo",
-      description: "Dedicated executive-level operations coordination for high-volume teams.",
+      description: "Dedicated coordination support for high-volume real estate teams.",
       features: [
-        "Full lead management & follow-up routing",
-        "Comprehensive listing management & upload",
+        "Full lead pipeline management & routing",
+        "Complete listing coordination & upload",
         "Priority VIP lead follow-up queues",
-        "Full transaction coordination (under-contract)",
-        "Monthly performance audits & strategy reviews",
+        "Full transaction coordination contract-to-close",
+        "Monthly yield audits & performance reviews",
         "Dedicated virtual operations coordinator",
       ],
       recommended: false,
-      ctaText: "Go Premium",
+      ctaText: "Start Premium",
     },
   ];
 
@@ -69,104 +69,109 @@ export default function Pricing() {
     {
       name: "Starter",
       priceRange: "$399 – $599 / mo",
-      description: "Basic guest and scheduling support for hosts with 1-2 listings.",
+      description: "Basic guest messaging and cleaner coordination for 1-2 properties.",
       features: [
-        "Guest messaging & booking confirmations",
+        "Guest message replies & booking accepts",
         "Calendar updates & reservation support",
         "Automated review requests & tracking",
         "Basic turnover cleaners scheduling",
-        "Check-in instruction delivery",
+        "Check-in directions dispatching",
       ],
       recommended: false,
-      ctaText: "Start with Starter",
+      ctaText: "Start Starter",
     },
     {
       name: "Growth",
       priceRange: "$799 – $1,199 / mo",
-      description: "Active hospitality operations management for serious multi-listing hosts.",
+      description: "Active guest response and turnover coordination for scaling hosts.",
       features: [
-        "24/7 Guest message responses (sub-5 mins)",
+        "24/7 guest answers under 5 minutes",
         "Full turnover scheduling & cleaner tracking",
-        "Post-cleaning photographic inspections check",
-        "Revenue management & dynamic pricing support",
-        "Guest issue handling & vendor dispatching",
-        "Weekly operations and review tracking",
+        "Post-cleaning photo inspections check",
+        "Revenue management & dynamic pricing sync",
+        "Guest emergency handling & vendor dispatch",
+        "Weekly operations and rating checks",
       ],
       recommended: true,
-      ctaText: "Choose Growth",
+      ctaText: "Start Growth",
     },
     {
       name: "Premium",
       priceRange: "$1,399 – $2,199 / mo",
-      description: "Complete hands-off operations management for scaled hosts & managers.",
+      description: "Hands-off operations management for scaled hosts and property managers.",
       features: [
-        "Full guest communication & VIP responses",
-        "Complete revenue optimization & platform management",
-        "Review disputes & guest damage claims tracking",
-        "Turnover quality control & site auditing",
-        "Monthly operational reviews & yield reporting",
-        "Direct emergency maintenance coordination",
+        "Full guest messaging & VIP support",
+        "Platform yield optimization & listing builds",
+        "Review disputes & damage documentation (AirCover)",
+        "Turnover quality control inspections",
+        "Monthly yield summaries & operations checks",
+        "Immediate emergency maintenance dispatches",
       ],
       recommended: false,
-      ctaText: "Go Premium",
+      ctaText: "Start Premium",
     },
   ];
 
   const faqs = [
     {
-      q: "How do you calculate where my pricing falls in the monthly range?",
-      a: "Our monthly retainers are tiered and tailored based on your volume. For Zillow agents, this is based on your active lead volume and CRM size. For Airbnb hosts, it depends on the number of properties and average occupancy rates. We set a clear, fixed price in our proposal before work begins.",
+      q: "How is the pricing calculated within the monthly ranges?",
+      a: "Retainer fees are set based on active lead volumes (Zillow) or property count and occupancy (Airbnb). We establish a fixed monthly fee in the proposal prior to starting operations.",
     },
     {
-      q: "Are software costs included in the monthly pricing?",
-      a: "No. You are responsible for your own CRM subscription (e.g. Follow Up Boss), channel managers, or pricing software (e.g. PriceLabs). We charge strictly for our operational expertise and human support. However, we keep actual software expenses minimal.",
+      q: "Are software subscriptions included in the fees?",
+      a: "No. You pay directly for your CRM (Follow Up Boss) or PMS/pricing software (PriceLabs). We charge for human operations management.",
     },
     {
-      q: "Do I have to sign a long-term contract?",
-      a: "No. All our retainers operate on a month-to-month agreement. You can upgrade, downgrade, or cancel at any time with a 30-day notice. We also offer a low-risk first-month pilot period so you can test our services first.",
+      q: "Can I cancel or change plans at any time?",
+      a: "Yes. All support contracts run month-to-month. You can scale support up or down with a 30-day notice. We offer a low-risk pilot month.",
     },
     {
-      q: "How does the sub-3-minute lead response guarantee work?",
-      a: "We integrate with your lead sources (Zillow, local MLS sites, Google Ads) to receive instant notifications. Our operations specialists monitor these feeds 24/7. The moment a lead is received, we text or call them. If we miss the response target, we credit your account.",
+      q: "How does the sub-3-minute response speed work?",
+      a: "We connect directly to your lead routes (Zillow, MLS, website) via APIs. Our team monitors notifications 24/7/365 to text, email, or call leads immediately.",
     },
   ];
 
   const activeTiers = platform === "zillow" ? zillowTiers : airbnbTiers;
 
   return (
-    <div className="bg-rockwell-cream min-h-screen py-16 md:py-24">
+    <div className="bg-rockwell-alabaster min-h-screen py-16 md:py-24">
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         {/* Page Header */}
-        <div className="text-center max-w-3xl mx-auto mb-16 space-y-6">
-          <h1 className="text-4xl md:text-5xl font-display font-medium text-rockwell-charcoal tracking-tight leading-[1.15]">
-            Transparent, Predictable{" "}
-            <span className="text-rockwell-green italic">Retainer Pricing</span>
+        <div className="max-w-3xl mb-16 md:mb-20">
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-rockwell-forest/5 border border-rockwell-forest/10 mb-4">
+            <span className="text-[0.65rem] font-bold uppercase tracking-[0.2em] text-rockwell-forest">
+              Pricing Matrices
+            </span>
+          </div>
+          <h1 className="text-4xl md:text-6xl font-display font-medium text-rockwell-forest tracking-tight leading-[1.08] mb-6">
+            Fixed retainer <br />
+            <span className="italic">pricing brackets</span>.
           </h1>
-          <p className="text-sm md:text-base text-rockwell-charcoal/70 font-sans font-light max-w-2xl mx-auto">
-            Choose your platform and choose a plan matching your scale. We offer fixed pricing within standard brackets so you can accurately forecast your operational overhead.
+          <p className="text-sm md:text-base text-rockwell-charcoal/80 font-sans font-light leading-relaxed">
+            Select your operations track and choose a plan. Fixed ranges keep your administrative overhead metrics predictable.
           </p>
 
           {/* Interactive Toggle Switch */}
-          <div className="inline-flex p-1 bg-rockwell-cream-dark/60 rounded-full border border-rockwell-beige/30 mt-6 shadow-sm">
+          <div className="inline-flex p-1 bg-rockwell-sand-light rounded-none border border-rockwell-sand/30 mt-8 shadow-sm">
             <button
               onClick={() => setPlatform("zillow")}
-              className={`px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition-all duration-300 ${
+              className={`px-6 py-2.5 rounded-none text-xs font-semibold uppercase tracking-widest transition-all duration-300 ${
                 platform === "zillow"
-                  ? "bg-rockwell-green text-rockwell-cream shadow-sm"
-                  : "text-rockwell-charcoal/65 hover:text-rockwell-green"
+                  ? "bg-rockwell-forest text-rockwell-alabaster"
+                  : "text-rockwell-forest/70 hover:text-rockwell-forest"
               }`}
             >
-              Zillow Solutions
+              Zillow Operations
             </button>
             <button
               onClick={() => setPlatform("airbnb")}
-              className={`px-6 py-2.5 rounded-full text-xs font-semibold uppercase tracking-widest transition-all duration-300 ${
+              className={`px-6 py-2.5 rounded-none text-xs font-semibold uppercase tracking-widest transition-all duration-300 ${
                 platform === "airbnb"
-                  ? "bg-rockwell-green text-rockwell-cream shadow-sm"
-                  : "text-rockwell-charcoal/65 hover:text-rockwell-green"
+                  ? "bg-rockwell-forest text-rockwell-alabaster"
+                  : "text-rockwell-forest/70 hover:text-rockwell-forest"
               }`}
             >
-              Airbnb Solutions
+              Airbnb Operations
             </button>
           </div>
         </div>
@@ -180,44 +185,44 @@ export default function Pricing() {
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 exit={{ opacity: 0, y: -15 }}
-                transition={{ duration: 0.3, delay: index * 0.05 }}
-                className={`flex flex-col justify-between p-8 rounded-sm border transition-all duration-300 relative ${
+                transition={{ duration: 0.25, delay: index * 0.05 }}
+                className={`flex flex-col justify-between p-8 rounded-none border transition-all duration-300 relative ${
                   tier.recommended
-                    ? "bg-white border-rockwell-green shadow-xl lg:scale-105 z-10"
-                    : "bg-white/80 border-rockwell-beige/25 shadow-sm"
+                    ? "bg-white border-rockwell-forest shadow-xl lg:scale-105 z-10"
+                    : "bg-white border-rockwell-forest/10 shadow-sm opacity-90"
                 }`}
               >
                 {tier.recommended && (
-                  <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-rockwell-green text-rockwell-cream text-[0.6rem] font-bold uppercase tracking-[0.2em] py-1.5 px-4 rounded-full flex items-center gap-1 shadow-md">
-                    <Star className="w-3 h-3 fill-rockwell-beige text-rockwell-beige" />
-                    <span>Most Popular</span>
+                  <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-rockwell-forest text-rockwell-sand text-[0.6rem] font-bold uppercase tracking-[0.2em] py-1 px-4 rounded-none flex items-center gap-1 shadow-md">
+                    <Star className="w-3 h-3 fill-rockwell-sand text-rockwell-sand" />
+                    <span>Recommended Support</span>
                   </div>
                 )}
 
                 <div className="space-y-6">
                   <div>
-                    <h3 className="text-xs font-bold uppercase tracking-widest text-rockwell-green">
+                    <h3 className="text-xs font-bold uppercase tracking-widest text-rockwell-forest">
                       {tier.name}
                     </h3>
-                    <div className="text-2xl md:text-3xl font-display font-bold text-rockwell-charcoal mt-3.5">
+                    <div className="text-2xl md:text-3.5xl font-display font-bold text-rockwell-forest mt-3.5">
                       {tier.priceRange}
                     </div>
-                    <p className="text-xs text-rockwell-charcoal/60 mt-3 leading-relaxed font-sans font-light">
+                    <p className="text-xs text-rockwell-charcoal/70 mt-3 leading-relaxed font-sans font-light">
                       {tier.description}
                     </p>
                   </div>
 
-                  <div className="h-px bg-rockwell-beige/20" />
+                  <div className="h-px bg-rockwell-forest/10" />
 
                   <div className="space-y-3.5">
-                    <div className="text-[0.65rem] font-bold uppercase tracking-widest text-rockwell-green">
-                      Features & Scope
+                    <div className="text-[0.65rem] font-bold uppercase tracking-widest text-rockwell-forest">
+                      Deliverables Included
                     </div>
                     <ul className="space-y-3">
                       {tier.features.map((feature, fIdx) => (
-                        <li key={fIdx} className="flex items-start gap-2.5 text-xs text-rockwell-charcoal/80">
-                          <Check className="w-4 h-4 text-rockwell-green shrink-0 mt-0.5" />
-                          <span className="leading-relaxed font-sans">{feature}</span>
+                        <li key={fIdx} className="flex items-start gap-2.5 text-xs text-rockwell-charcoal/90">
+                          <Check className="w-4 h-4 text-rockwell-forest shrink-0 mt-0.5" />
+                          <span className="leading-relaxed font-sans font-light">{feature}</span>
                         </li>
                       ))}
                     </ul>
@@ -240,8 +245,8 @@ export default function Pricing() {
         </div>
 
         {/* FAQs */}
-        <div className="max-w-3xl mx-auto border-t border-rockwell-beige/30 pt-16">
-          <h2 className="text-2xl font-display font-medium text-rockwell-charcoal text-center mb-12">
+        <div className="max-w-3xl mx-auto border-t border-rockwell-forest/10 pt-16">
+          <h2 className="text-2xl font-display font-medium text-rockwell-forest text-center mb-12">
             Frequently Asked Questions
           </h2>
           <div className="space-y-4">
@@ -250,17 +255,17 @@ export default function Pricing() {
               return (
                 <div
                   key={idx}
-                  className="bg-white border border-rockwell-beige/20 rounded-sm overflow-hidden"
+                  className="bg-white border border-rockwell-forest/10 rounded-none overflow-hidden"
                 >
                   <button
                     onClick={() => setActiveFaq(isOpen ? null : idx)}
                     className="w-full p-5 flex items-center justify-between text-left focus:outline-none"
                   >
-                    <span className="font-display text-sm font-medium text-rockwell-charcoal pr-4">
+                    <span className="font-display text-sm font-semibold text-rockwell-forest pr-4">
                       {faq.q}
                     </span>
                     <HelpCircle
-                      className={`w-4 h-4 text-rockwell-green shrink-0 transition-transform duration-300 ${
+                      className={`w-4 h-4 text-rockwell-forest shrink-0 transition-transform duration-300 ${
                         isOpen ? "rotate-180" : ""
                       }`}
                     />
@@ -271,10 +276,10 @@ export default function Pricing() {
                         initial={{ height: 0 }}
                         animate={{ height: "auto" }}
                         exit={{ height: 0 }}
-                        transition={{ duration: 0.25 }}
+                        transition={{ duration: 0.2, type: "spring" as const, stiffness: 200, damping: 25 }}
                         className="overflow-hidden"
                       >
-                        <div className="px-5 pb-5 text-xs text-rockwell-charcoal/70 leading-relaxed font-sans border-t border-rockwell-beige/10 pt-3">
+                        <div className="px-5 pb-5 text-xs text-rockwell-charcoal/70 leading-relaxed font-sans border-t border-rockwell-forest/5 pt-3 font-light">
                           {faq.a}
                         </div>
                       </motion.div>

@@ -11,12 +11,11 @@ export default function Logo({
   className = "",
   light = false,
 }: LogoProps) {
-  const iconColorGreen = light ? "currentColor" : "#2A3E34";
-  const iconColorBeige = light ? "rgba(255,255,255,0.6)" : "#D4C3B3";
-  const textColorMain = light ? "#FAF9F6" : "#181B1A";
-  const textColorSub = light ? "#D4C3B3" : "#8A7E72";
+  const iconColorForest = light ? "currentColor" : "#2C362B";
+  const iconColorSand = light ? "rgba(255,255,255,0.6)" : "#EAE3D2";
+  const textColorMain = light ? "#F9F8F6" : "#222222";
+  const textColorSub = light ? "#EAE3D2" : "#555555";
 
-  // Monogram SVG: intersecting green and beige geometric chevron-like tiles
   const logoIcon = (
     <svg
       width="40"
@@ -29,29 +28,29 @@ export default function Logo({
       {/* Top/Left Forest Green Segments */}
       <path
         d="M20 35 L45 10 L60 10 L35 35 Z"
-        fill={iconColorGreen}
+        fill={iconColorForest}
       />
       <path
         d="M15 50 L40 25 L55 25 L30 50 Z"
-        fill={iconColorGreen}
+        fill={iconColorForest}
       />
       <path
         d="M20 65 L45 40 L60 40 L35 65 Z"
-        fill={iconColorGreen}
+        fill={iconColorForest}
       />
 
-      {/* Bottom/Right Sand Beige Segments */}
+      {/* Bottom/Right Champagne Sand Segments */}
       <path
         d="M40 60 L65 35 L80 35 L55 60 Z"
-        fill={iconColorBeige}
+        fill={iconColorSand}
       />
       <path
         d="M45 75 L70 50 L85 50 L60 75 Z"
-        fill={iconColorBeige}
+        fill={iconColorSand}
       />
       <path
         d="M40 90 L65 65 L80 65 L55 90 Z"
-        fill={iconColorBeige}
+        fill={iconColorSand}
       />
     </svg>
   );

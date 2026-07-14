@@ -3,175 +3,114 @@
 import React from "react";
 import { motion } from "framer-motion";
 import Button from "./ui/Button";
-import { CheckCircle2, ShieldAlert } from "lucide-react";
 
 export default function Hero() {
   const containerVariants = {
     hidden: { opacity: 0 },
     visible: {
       opacity: 1,
-      transition: {
-        staggerChildren: 0.15,
-        delayChildren: 0.1,
-      },
+      transition: { staggerChildren: 0.1, delayChildren: 0.05 },
     },
   };
 
   const itemVariants = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, y: 20 },
     visible: {
       opacity: 1,
       y: 0,
-      transition: {
-        type: "spring" as const,
-        stiffness: 100,
-        damping: 20,
-      },
+      transition: { type: "spring" as const, stiffness: 120, damping: 20 },
     },
   };
 
   return (
-    <section className="relative overflow-hidden bg-rockwell-cream py-16 md:py-28 border-b border-rockwell-beige/10">
-      {/* Decorative subtle texture/grid background */}
-      <div className="absolute inset-0 opacity-[0.03] pointer-events-none bg-[radial-gradient(#2A3E34_1px,transparent_1px)] [background-size:24px_24px]" />
+    <section className="relative overflow-hidden bg-rockwell-alabaster pt-12 pb-20 md:pt-16 md:pb-28">
+      {/* Editorial top hairline border */}
+      <div className="w-full h-px bg-rockwell-forest/10 mb-12 md:mb-16" />
 
-      <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+      <div className="max-w-7xl mx-auto px-6 md:px-12">
         <motion.div
           variants={containerVariants}
           initial="hidden"
           animate="visible"
-          className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center"
+          className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16"
         >
-          {/* Text Content */}
-          <div className="lg:col-span-7 flex flex-col space-y-8">
-            <motion.div variants={itemVariants} className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-rockwell-green/5 border border-rockwell-green/10 self-start">
-              <span className="w-1.5 h-1.5 rounded-full bg-rockwell-green animate-pulse" />
-              <span className="text-[0.7rem] font-bold uppercase tracking-[0.2em] text-rockwell-green">
-                Operations & Support Agency
-              </span>
+          {/* Typographic offset layout */}
+          <div className="lg:col-span-8 flex flex-col justify-center space-y-8">
+            <motion.div variants={itemVariants} className="text-xs font-bold tracking-[0.25em] uppercase text-rockwell-forest">
+              Operations support agency • USA
             </motion.div>
 
             <motion.h1
               variants={itemVariants}
-              className="text-4xl sm:text-5xl lg:text-6xl font-display font-medium text-rockwell-charcoal tracking-tight leading-[1.1]"
+              className="text-4xl sm:text-5xl lg:text-7xl font-display font-medium text-rockwell-forest tracking-tight leading-[1.05]"
             >
-              Systemized Operations for{" "}
-              <span className="text-rockwell-green italic">High-Volume</span> Agents & Hosts
+              Operations <br className="hidden sm:inline" />
+              Without the <span className="italic">Friction</span>.
             </motion.h1>
 
+            {/* Core statement exact match */}
             <motion.p
               variants={itemVariants}
-              className="text-lg md:text-xl text-rockwell-charcoal/80 font-sans leading-relaxed font-light"
+              className="text-base sm:text-lg text-rockwell-charcoal/90 font-sans font-light leading-relaxed max-w-2xl"
             >
-              We help Zillow agents and Airbnb hosts save time, stay organized, and avoid lost revenue by handling the follow-up, coordination, and operational tasks that slow them down.
+              I help Zillow agents and Airbnb hosts save time, stay organized, and avoid lost revenue by handling the follow-up, coordination, and operational tasks that slow them down.
             </motion.p>
 
-            <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4">
+            <motion.div variants={itemVariants} className="flex flex-col sm:flex-row gap-4 pt-4">
               <Button href="/audit" variant="primary" size="lg" withArrow>
-                Request a Free Operations Audit
+                Request Operations Audit
               </Button>
               <Button href="/pricing" variant="outline" size="lg">
-                View Service Retainers
+                View Retainers
               </Button>
-            </motion.div>
-
-            <motion.div
-              variants={itemVariants}
-              className="grid grid-cols-2 gap-4 border-t border-rockwell-beige/30 pt-6 mt-2"
-            >
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-rockwell-green shrink-0" />
-                <span className="text-xs text-rockwell-charcoal/70 uppercase tracking-wider font-semibold">
-                  Zero Lead Leakage
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <CheckCircle2 className="w-4 h-4 text-rockwell-green shrink-0" />
-                <span className="text-xs text-rockwell-charcoal/70 uppercase tracking-wider font-semibold">
-                  Smooth Turnovers
-                </span>
-              </div>
             </motion.div>
           </div>
 
-          {/* Premium Visual Mockup (Right Column) */}
-          <div className="lg:col-span-5 relative mt-6 lg:mt-0">
+          {/* Editorial Metric Divider Panel (Right Column) */}
+          <div className="lg:col-span-4 border-t lg:border-t-0 lg:editorial-border-l border-rockwell-forest/10 pt-12 lg:pt-0 lg:pl-12 flex flex-col justify-between">
             <motion.div
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ duration: 0.8, delay: 0.4 }}
-              className="relative aspect-square w-full max-w-[450px] mx-auto bg-gradient-to-tr from-rockwell-green to-rockwell-green-light rounded-sm p-6 shadow-2xl flex flex-col justify-between text-rockwell-cream overflow-hidden"
+              variants={itemVariants}
+              className="space-y-12"
             >
-              {/* Abstract decorative elements */}
-              <div className="absolute -top-12 -right-12 w-48 h-48 bg-white/5 rounded-full blur-2xl" />
-              <div className="absolute -bottom-16 -left-16 w-60 h-60 bg-rockwell-beige/10 rounded-full blur-3xl" />
-
-              {/* CRM mockup header */}
-              <div className="flex items-center justify-between border-b border-white/10 pb-4">
-                <div className="flex items-center gap-2">
-                  <div className="w-3 h-3 rounded-full bg-white/20" />
-                  <div className="w-3 h-3 rounded-full bg-white/20" />
-                  <div className="w-3 h-3 rounded-full bg-white/20" />
+              {/* Metric Block 1 */}
+              <div className="space-y-3">
+                <div className="text-6xl font-display font-bold text-rockwell-forest leading-none">
+                  &lt; 3m
                 </div>
-                <span className="text-[0.65rem] tracking-[0.15em] uppercase text-rockwell-beige opacity-80">
-                  Operations Control Center
-                </span>
+                <div className="h-px bg-rockwell-forest/10 w-full" />
+                <p className="text-xs text-rockwell-charcoal/70 font-sans tracking-wide leading-relaxed">
+                  Zillow connection call-back delay. Quick response secures lead close rates before prospects drop off.
+                </p>
               </div>
 
-              {/* Status metrics grid */}
-              <div className="grid grid-cols-2 gap-4 my-auto">
-                <div className="bg-white/5 backdrop-blur-sm p-4 border border-white/10 rounded-sm">
-                  <div className="text-xs text-rockwell-beige uppercase tracking-wider font-medium opacity-80">
-                    Lead Response Time
-                  </div>
-                  <div className="text-2xl font-semibold mt-1 font-display">
-                    &lt; 3 mins
-                  </div>
-                  <div className="text-[0.65rem] text-emerald-400 mt-1">
-                    &darr; 85% vs Industry Avg
-                  </div>
+              {/* Metric Block 2 */}
+              <div className="space-y-3">
+                <div className="text-6xl font-display font-bold text-rockwell-forest leading-none">
+                  100%
                 </div>
-
-                <div className="bg-white/5 backdrop-blur-sm p-4 border border-white/10 rounded-sm">
-                  <div className="text-xs text-rockwell-beige uppercase tracking-wider font-medium opacity-80">
-                    Turnover Accuracy
-                  </div>
-                  <div className="text-2xl font-semibold mt-1 font-display">
-                    100%
-                  </div>
-                  <div className="text-[0.65rem] text-emerald-400 mt-1">
-                    0 Missed Check-ins
-                  </div>
-                </div>
-
-                <div className="bg-white/5 backdrop-blur-sm p-4 border border-white/10 rounded-sm">
-                  <div className="text-xs text-rockwell-beige uppercase tracking-wider font-medium opacity-80">
-                    CRM Audit Status
-                  </div>
-                  <div className="text-sm font-semibold mt-1.5 flex items-center gap-1.5 text-emerald-300">
-                    <CheckCircle2 className="w-4 h-4" /> Healthy
-                  </div>
-                </div>
-
-                <div className="bg-white/5 backdrop-blur-sm p-4 border border-white/10 rounded-sm">
-                  <div className="text-xs text-rockwell-beige uppercase tracking-wider font-medium opacity-80">
-                    Leakage Risk
-                  </div>
-                  <div className="text-sm font-semibold mt-1.5 flex items-center gap-1.5 text-amber-300">
-                    <ShieldAlert className="w-4 h-4" /> Secured
-                  </div>
-                </div>
+                <div className="h-px bg-rockwell-forest/10 w-full" />
+                <p className="text-xs text-rockwell-charcoal/70 font-sans tracking-wide leading-relaxed">
+                  Cleaner alignment score. Automated schedule triggers eliminate guest checkout delays and turnover confusion.
+                </p>
               </div>
 
-              {/* CRM footer status */}
-              <div className="border-t border-white/10 pt-4 flex justify-between items-center text-[0.65rem] opacity-75">
-                <span>ACTIVE PIPELINES: 8</span>
-                <span className="font-semibold text-rockwell-beige">ROCKWELL SYSTEM ACTIVE</span>
+              {/* Metric Block 3 */}
+              <div className="space-y-3">
+                <div className="text-6xl font-display font-bold text-rockwell-forest leading-none">
+                  +30%
+                </div>
+                <div className="h-px bg-rockwell-forest/10 w-full" />
+                <p className="text-xs text-rockwell-charcoal/70 font-sans tracking-wide leading-relaxed">
+                  Average pipeline database reactivation response rate. Lost leads recovered via systemized email and text follow-up.
+                </p>
               </div>
             </motion.div>
           </div>
         </motion.div>
       </div>
+
+      {/* Editorial bottom hairline border */}
+      <div className="w-full h-px bg-rockwell-forest/10 mt-16 md:mt-24" />
     </section>
   );
 }

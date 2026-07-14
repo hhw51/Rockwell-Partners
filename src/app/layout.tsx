@@ -18,36 +18,26 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://rockwellprop.com"),
   title: {
     template: "%s | Rockwell Partners",
-    default: "Rockwell Partners | Real Estate & Airbnb Operations Support",
+    default: "Rockwell Partners | US Real Estate & Airbnb Operations Support",
   },
   description:
-    "High-impact operations, transaction, and guest communication support for US-based Zillow real estate agents and Airbnb hosts. Stop lead leakage and turnover confusion today.",
+    "We provide direct operational support, transaction coordination, and guest communication for Zillow agents and short-term rental hosts.",
   keywords: [
-    "Zillow agent support",
-    "Airbnb operations support",
-    "Real estate transaction coordinator",
-    "CRM cleanup for agents",
-    "Airbnb turnover coordination",
-    "Guest communication service",
-    "Lead leakage audit",
-    "Real estate assistant",
-    "Short term rental manager support",
+    "Zillow operations coordinator",
+    "Airbnb host support team",
+    "Real estate transaction management",
+    "CRM pipeline cleaning",
+    "Airbnb turnover assistant",
+    "Short term rental pricing optimizer",
+    "US real estate operations",
   ],
-  authors: [{ name: "Rockwell Partners" }],
-  creator: "Rockwell Partners",
-  publisher: "Rockwell Partners",
-  formatDetection: {
-    email: false,
-    address: false,
-    telephone: false,
-  },
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Rockwell Partners | Real Estate & Airbnb Operations Support",
+    title: "Rockwell Partners | Operations & Communication Support",
     description:
-      "We handle lead follow-up, CRM cleanup, guest messaging, and turnover coordination so you can focus on scale.",
+      "We handle lead response, CRM cleanup, guest messaging, and cleaner scheduling for US agents and hosts.",
     url: "https://rockwellprop.com",
     siteName: "Rockwell Partners",
     images: [
@@ -55,7 +45,7 @@ export const metadata: Metadata = {
         url: "/og-image.jpg",
         width: 1200,
         height: 630,
-        alt: "Rockwell Partners - Operations Support",
+        alt: "Rockwell Partners operations dashboard",
       },
     ],
     locale: "en_US",
@@ -63,35 +53,28 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rockwell Partners | Operations & Communication Support",
+    title: "Rockwell Partners | Operations Support",
     description:
-      "Scale your real estate sales or Airbnb hosting. We handle CRM cleanup, transaction coordination, guest messages, and cleaner scheduling.",
+      "Operational support, CRM pipeline cleaning, and guest messaging for Zillow agents and Airbnb hosts.",
     images: ["/og-image.jpg"],
   },
   robots: {
     index: true,
     follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-      "max-video-preview": -1,
-      "max-image-preview": "large",
-      "max-snippet": -1,
-    },
   },
 };
 
 export default function RootLayout({
   children,
-  }: Readonly<{
-    children: React.ReactNode;
-  }>) {
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
   return (
     <html
       lang="en"
       className={`${inter.variable} ${playfair.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-rockwell-cream text-rockwell-charcoal">
+      <body className="min-h-full flex flex-col bg-rockwell-alabaster text-rockwell-charcoal">
         <Header />
         <main className="flex-grow flex flex-col pt-24">
           {children}

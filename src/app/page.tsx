@@ -7,57 +7,59 @@ import Button from "@/components/ui/Button";
 import { ArrowRight, Sparkles, ClipboardCheck } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Operations & Lead Management Support",
+  title: "Real Estate & Airbnb Operations Support",
   description:
-    "We provide sub-3-minute lead response, CRM cleanup, transaction coordination, and short-term rental turnover operations support for agents and hosts.",
+    "We provide direct lead response, CRM cleanup, guest messaging, and cleaner syncs. We help Zillow agents and Airbnb hosts protect their revenue pipelines.",
 };
 
 export default function Home() {
   return (
-    <div className="flex flex-col w-full">
+    <div className="flex flex-col w-full bg-rockwell-alabaster">
       {/* Hero Section */}
       <Hero />
 
-      {/* Trust Comparison Section */}
+      {/* Trust & Comparison Section */}
       <TrustSection />
 
-      {/* Dual Path Navigation Split Section */}
+      {/* Dual Path Segmentation Section */}
       <SplitPath />
 
-      {/* Action CTA Section */}
-      <section className="bg-rockwell-charcoal text-rockwell-cream py-20 md:py-32 relative overflow-hidden">
-        {/* Abstract background grid */}
-        <div className="absolute inset-0 opacity-[0.02] pointer-events-none bg-[radial-gradient(#FAF9F6_1px,transparent_1px)] [background-size:32px_32px]" />
-        
-        <div className="max-w-4xl mx-auto px-6 text-center relative z-10 space-y-8">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 mx-auto">
-            <Sparkles className="w-4 h-4 text-rockwell-beige" />
-            <span className="text-[0.65rem] font-bold uppercase tracking-[0.25em] text-rockwell-beige">
-              Limited Opportunity
-            </span>
-          </div>
+      {/* Asymmetric Bottom CTA Section */}
+      <section className="bg-rockwell-slate text-rockwell-alabaster py-20 md:py-28 relative overflow-hidden">
+        <div className="max-w-7xl mx-auto px-6 md:px-12 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-16 items-center">
+            
+            {/* CTA copy */}
+            <div className="lg:col-span-8 space-y-6">
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 bg-white/5 border border-white/10 text-rockwell-sand">
+                <Sparkles className="w-3.5 h-3.5" />
+                <span className="text-[0.65rem] font-bold uppercase tracking-[0.25em]">
+                  Complimentary Analysis
+                </span>
+              </div>
+              <h2 className="text-3xl md:text-5xl font-display font-medium text-rockwell-sand tracking-tight leading-tight">
+                Secure your conversion pipelines.
+              </h2>
+              <p className="text-sm text-rockwell-sand-light/70 max-w-2xl font-sans font-light leading-relaxed">
+                We perform direct audits of Zillow lead response tracks and short-term rental calendars. Get a clear report displaying where tasks slip through and where your business loses money.
+              </p>
+            </div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-display font-medium leading-tight">
-            Stop losing opportunities to administrative friction.
-          </h2>
-          
-          <p className="text-sm md:text-base text-rockwell-beige/70 max-w-2xl mx-auto font-sans font-light leading-relaxed">
-            We will conduct a detailed, custom Lead Leakage & Operations Audit of your current systems. No charge, no obligation. We will identify exactly where tasks are falling through and outline a structured monthly plan to fix it.
-          </p>
+            {/* Action buttons layout */}
+            <div className="lg:col-span-4 flex flex-col gap-4 border-t lg:border-t-0 lg:editorial-border-l border-white/10 pt-8 lg:pt-0 lg:pl-12">
+              <Button href="/audit" variant="beige" size="lg" className="w-full justify-between">
+                <span>Request Free Audit</span>
+                <ClipboardCheck className="w-4 h-4" />
+              </Button>
+              <Button href="/pricing" variant="outlineLight" size="lg" className="w-full justify-between">
+                <span>View Service Retainers</span>
+                <ArrowRight className="w-4 h-4" />
+              </Button>
+              <div className="text-[0.65rem] text-rockwell-sand/40 text-center font-sans tracking-wide">
+                Takes 2 minutes • Direct operations review
+              </div>
+            </div>
 
-          <div className="pt-4 flex flex-col sm:flex-row justify-center items-center gap-4">
-            <Button href="/audit" variant="beige" size="lg" className="w-full sm:w-auto">
-              <ClipboardCheck className="w-5 h-5" />
-              <span>Get Your Free Audit</span>
-            </Button>
-            <Button href="/pricing" variant="outline" size="lg" className="text-rockwell-cream border-white/10 hover:bg-white/5 hover:border-white/30 w-full sm:w-auto">
-              <span>View Service Retainers</span>
-              <ArrowRight className="w-4 h-4" />
-            </Button>
-          </div>
-
-          <div className="text-xs text-rockwell-beige/40 pt-4 font-sans">
-            Takes under 2 minutes • Tailored specifically for Zillow agents and Airbnb hosts
           </div>
         </div>
       </section>

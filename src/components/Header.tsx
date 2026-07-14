@@ -25,7 +25,6 @@ export default function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close mobile menu on route change
   useEffect(() => {
     setIsOpen(false);
   }, [pathname]);
@@ -38,14 +37,13 @@ export default function Header() {
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-50 transition-all duration-500 ${
+      className={`fixed top-0 left-0 w-full z-50 transition-all duration-350 ${
         scrolled
-          ? "bg-rockwell-cream/80 backdrop-blur-md border-b border-rockwell-beige/20 py-4 shadow-sm"
+          ? "bg-rockwell-alabaster/80 backdrop-blur-md border-b border-rockwell-sand/20 py-4 shadow-sm"
           : "bg-transparent py-6"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
-        {/* Logo */}
         <Link href="/" className="focus:outline-none">
           <Logo variant="horizontal" />
         </Link>
@@ -58,17 +56,17 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`relative text-sm font-medium tracking-wider uppercase transition-colors duration-300 py-1.5 focus:outline-none ${
+                className={`relative text-xs font-semibold tracking-widest uppercase transition-colors duration-300 py-1.5 focus:outline-none ${
                   isActive
-                    ? "text-rockwell-green"
-                    : "text-rockwell-charcoal/70 hover:text-rockwell-green"
+                    ? "text-rockwell-forest"
+                    : "text-rockwell-charcoal/70 hover:text-rockwell-forest"
                 }`}
               >
                 {link.name}
                 {isActive && (
                   <motion.span
                     layoutId="activeNav"
-                    className="absolute bottom-0 left-0 w-full h-0.5 bg-rockwell-green"
+                    className="absolute bottom-0 left-0 w-full h-[2px] bg-rockwell-forest"
                     transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
@@ -80,14 +78,14 @@ export default function Header() {
         {/* CTA Button */}
         <div className="hidden md:block">
           <Button href="/audit" variant="primary" size="sm" withArrow>
-            Free Operations Audit
+            Free Audit
           </Button>
         </div>
 
         {/* Mobile Menu Button */}
         <button
           onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden p-2 text-rockwell-green focus:outline-none"
+          className="md:hidden p-2 text-rockwell-forest focus:outline-none"
           aria-label="Toggle Menu"
         >
           {isOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -101,7 +99,7 @@ export default function Header() {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
-            className="md:hidden bg-rockwell-cream border-b border-rockwell-beige/25 overflow-hidden"
+            className="md:hidden bg-rockwell-alabaster border-b border-rockwell-sand/20 overflow-hidden"
           >
             <div className="px-6 py-8 flex flex-col gap-6">
               {navLinks.map((link) => {
@@ -110,9 +108,9 @@ export default function Header() {
                   <Link
                     key={link.href}
                     href={link.href}
-                    className={`text-lg font-display tracking-wide border-b border-rockwell-beige/10 pb-2 ${
+                    className={`text-sm font-semibold uppercase tracking-wider border-b border-rockwell-sand/10 pb-2 ${
                       isActive
-                        ? "text-rockwell-green font-semibold"
+                        ? "text-rockwell-forest font-bold"
                         : "text-rockwell-charcoal/80"
                     }`}
                   >
@@ -121,7 +119,7 @@ export default function Header() {
                 );
               })}
               <Button href="/audit" variant="primary" size="md" className="w-full justify-between">
-                <span>Free Operations Audit</span>
+                <span>Free Audit</span>
                 <ArrowRight className="w-4 h-4" />
               </Button>
             </div>

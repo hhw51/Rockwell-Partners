@@ -1,26 +1,52 @@
 @import "tailwindcss";
 
+@theme {
+  --color-rockwell-green: #2A3E34;
+  --color-rockwell-green-light: #3A5548;
+  --color-rockwell-green-dark: #1E2E25;
+  --color-rockwell-beige: #D4C3B3;
+  --color-rockwell-beige-light: #ECE5DE;
+  --color-rockwell-beige-dark: #BCA896;
+  --color-rockwell-cream: #FAF9F6;
+  --color-rockwell-cream-dark: #EFECE6;
+  --color-rockwell-charcoal: #181B1A;
+  --color-rockwell-offblack: #121312;
+  
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --background: #FAF9F6;
+  --foreground: #181B1A;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: #FAF9F6;
+  color: #181B1A;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+/* Smooth Scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar for Premium Feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4C3B3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2A3E34;
 }

@@ -20,7 +20,7 @@ export async function POST(req: NextRequest) {
 
     // Field-level validation check
     const { platform, timeDrain, leadLeakage, name, email, phone, volume, software, website } = body;
-    
+
     if (!platform || !name || !email || !phone || !volume) {
       return NextResponse.json(
         { error: "Required fields are missing." },
@@ -72,8 +72,9 @@ Rockwell Partners LLC • Operations Queue Dispatch
 `;
 
     const mailOptions = {
-      from: `"Rockwell Audit Desk" <${process.env.BREVO_SMTP_LOGIN}>`,
+      from: `"Rockwell Audit Desk" <${process.env.BREVO_SENDER_EMAIL}>`,
       to: "hello@rockwellprop.com",
+      replyTo: email, // Lets you click "Reply" to answer the lead directly
       subject: `Audit Request: ${name} (${platform.toUpperCase()})`,
       text: textEmail,
     };
